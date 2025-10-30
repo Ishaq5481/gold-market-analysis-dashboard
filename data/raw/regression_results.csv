@@ -1,0 +1,5 @@
+Date,Variable,Coefficient
+2025-10-01,const,-42.2397
+2025-10-01,Investment_Lag,0.0685
+2025-10-01,CentralBank_Lag,0.0379
+2025-10-01,Inflation_Change,2.2133
